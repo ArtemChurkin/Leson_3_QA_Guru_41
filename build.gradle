@@ -22,3 +22,9 @@ tasks.withType(JavaCompile){
 test {
     useJUnitPlatform()
 }
+
+// task android(type^ Test) {
+//    useJUnitPlatform{                позволяет запускать только тесты с меткойАндроид)
+//        includeTags("android")
+//        }
+// }
