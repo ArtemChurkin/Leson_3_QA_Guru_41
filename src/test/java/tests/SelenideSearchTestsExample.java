@@ -1,4 +1,4 @@
-package Tests;
+package tests;
 
 import com.codeborne.selenide.Condition;
 import org.junit.jupiter.api.Test;
